@@ -3,7 +3,7 @@
 Motion Capture (aka "mocap") is a Minecraft mod for recording movements and actions of player and surrounding it entities.
 Unlike Replay Mod or Flashback it's server-side mod, which means playbacks can interact with real world.
 Fabric build is not even required to be installed on a client when working on multiplayer servers,
-although it's required by some features. (TODO: provide link to client feature list)
+although it's required by some features (as of 1.4, it's only required by [skins "from files"](2.4-Applying-skins-and-player_as_entity#Skin-from-file))
 
 Terms and concepts used in mod and documentation:
 - Recording - it can refer to two things, either current recording/tracking of player actions, or saved file with recorded player actions.

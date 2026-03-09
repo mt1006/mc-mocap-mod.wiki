@@ -9,12 +9,12 @@ WARNING: This documentation is for version 1.4 and both documentation and 1.4 it
 	- [Creating and using scenes](2.3-Creating-and-using-scenes)
 	- [Applying skins and "player as entity"](2.4-Applying-skins-and-player_as_entity)
 	- [Synchronizing recordings](2.5-Synchronizing-recordings)
-	- Managing recording and scene files
+	- [Managing recording and scene files](2.6-Managing-recording-and-scene-files)
 	- Playback modifiers
 		- Entity filters
 		- Transformations
 		- Time modifiers
-	- Settings
+	- [Settings](2.8-Settings)
 	- Playback of current recording, managing concurrent recordings and batch saving
 - Developers guide - API documentation
 - Developers guide - file format documentation
