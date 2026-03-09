@@ -20,4 +20,4 @@ WARNING: This documentation is for version 1.4 and both documentation and 1.4 it
 - Developers guide - file format documentation
 	- [Recording file format](4.1-Recording-file-format)
 	- [Scene file format](4.2-Scene-file-format)
-	- Legacy scene file format
+	- [Legacy scene file format](4.3-Legacy-scene-file-format)
