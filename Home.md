@@ -10,10 +10,7 @@ WARNING: This documentation is for version 1.4 and both documentation and 1.4 it
 	- [Applying skins and "player as entity"](2.4-Applying-skins-and-player_as_entity)
 	- [Synchronizing recordings](2.5-Synchronizing-recordings)
 	- [Managing recording and scene files](2.6-Managing-recording-and-scene-files)
-	- Playback modifiers
-		- Entity filters
-		- Transformations
-		- Time modifiers
+	- [Playback modifiers and entity filters](2.7-Playback-modifiers-and-entity-filters)
 	- [Settings](2.8-Settings)
 	- Playback of current recording, managing concurrent recordings and batch saving
 - Developers guide - API documentation
